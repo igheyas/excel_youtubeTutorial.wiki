@@ -23,5 +23,6 @@ We'll also do what we called a car inventory project.
 <img width="1170" height="158" alt="image" src="https://github.com/user-attachments/assets/cf6561e4-de0c-4e60-baa6-99e9cf26ab42" />
 <img width="1100" height="138" alt="image" src="https://github.com/user-attachments/assets/7e11f405-b3bd-40e4-8fe3-5e44dd96d6fe" />
 <img width="1520" height="980" alt="image" src="https://github.com/user-attachments/assets/aeb8a5f9-c0b6-4d1f-9dfb-3dd4b8d45cf6" />
+<img width="1848" height="1190" alt="image" src="https://github.com/user-attachments/assets/d733b217-30f5-4c98-b04e-e8e128855683" />
 
 Time: 2:21
