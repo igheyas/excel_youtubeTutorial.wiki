@@ -25,4 +25,8 @@ We'll also do what we called a car inventory project.
 <img width="1520" height="980" alt="image" src="https://github.com/user-attachments/assets/aeb8a5f9-c0b6-4d1f-9dfb-3dd4b8d45cf6" />
 <img width="1848" height="1190" alt="image" src="https://github.com/user-attachments/assets/d733b217-30f5-4c98-b04e-e8e128855683" />
 
-Time: 2:21
+Now let's continue with the first lesson:
+Now here is the first lesson. We will work with Payroll.
+<img width="2092" height="1314" alt="image" src="https://github.com/user-attachments/assets/9d3ae1de-81f1-4a5c-9808-e92d99ccf913" />
+
+Time: 4:16
