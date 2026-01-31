@@ -29,4 +29,18 @@ Now let's continue with the first lesson:
 Now here is the first lesson. We will work with Payroll.
 <img width="2092" height="1314" alt="image" src="https://github.com/user-attachments/assets/9d3ae1de-81f1-4a5c-9808-e92d99ccf913" />
 
-Time: 4:16
+You can see we'll set up a group of employees
+<img width="1254" height="198" alt="image" src="https://github.com/user-attachments/assets/6eaf14da-d8ef-4200-8061-13e64f5fd4ef" />
+<img width="1202" height="172" alt="image" src="https://github.com/user-attachments/assets/86f8a976-5e0e-4362-9f31-f3073b42cffa" />
+<img width="1246" height="208" alt="image" src="https://github.com/user-attachments/assets/f5406f2e-8bf9-4136-836c-02161f5d3275" />
+<img width="1302" height="194" alt="image" src="https://github.com/user-attachments/assets/99b973b5-c79f-48b8-8aed-1bb7b345a1e3" />
+<img width="1186" height="146" alt="image" src="https://github.com/user-attachments/assets/6d445b01-f6ec-40de-b338-04dbaf1e8fd6" />
+
+We are going to use excel for business. We're going to launch the program :
+<img width="1822" height="1056" alt="image" src="https://github.com/user-attachments/assets/a37ad359-2b9b-406e-ab8c-cef2904cc2c0" />
+and launching blank workbook:
+<img width="1782" height="1014" alt="image" src="https://github.com/user-attachments/assets/f9cbbd72-f6ae-457d-984a-2548fc0dcbfc" />
+We need to create some column name first:
+<img width="886" height="452" alt="image" src="https://github.com/user-attachments/assets/1f218659-37fa-4daa-9bbd-21cc9891c8a0" />
+
+Time: 6:26
